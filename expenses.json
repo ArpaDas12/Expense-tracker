@@ -1,0 +1,79 @@
+{
+  "E001": {
+    "name": "Grocery Shopping",
+    "amount": 85.5,
+    "category": "Food",
+    "date": "2026-12-01",
+    "description": "Weekly groceries including vegetables, rice and chicken"
+  },
+  "E002": {
+    "name": "Electricity Bill",
+    "amount": 60.0,
+    "category": "Utilities",
+    "date": "2026-12-02",
+    "description": "Monthly electricity bill payment"
+  },
+  "E003": {
+    "name": "Bus Pass",
+    "amount": 25.0,
+    "category": "Transportation",
+    "date": "2026-12-03",
+    "description": "Monthly bus pass for commuting"
+  },
+  "E004": {
+    "name": "Internet Subscription",
+    "amount": 30.0,
+    "category": "Utilities",
+    "date": "2026-12-05",
+    "description": "Home broadband monthly fee"
+  },
+  "E005": {
+    "name": "Dinner Out",
+    "amount": 42.75,
+    "category": "Food",
+    "date": "2026-12-06",
+    "description": "Dinner with friends at a restaurant"
+  },
+  "E006": {
+    "name": "Movie Tickets",
+    "amount": 18.0,
+    "category": "Entertainment",
+    "date": "2026-12-08",
+    "description": "Two tickets for a weekend movie"
+  },
+  "E007": {
+    "name": "Pharmacy",
+    "amount": 22.4,
+    "category": "Health",
+    "date": "2026-12-10",
+    "description": "Medicine and vitamins"
+  },
+  "E008": {
+    "name": "Online Course",
+    "amount": 49.99,
+    "category": "Education",
+    "date": "2026-12-12",
+    "description": "Web development course enrollment"
+  },
+  "E009": {
+    "name": "New Shoes",
+    "amount": 55.0,
+    "category": "Shopping",
+    "date": "2026-12-14",
+    "description": "Pair of casual sneakers"
+  },
+  "E010": {
+    "name": "House Rent",
+    "amount": 350.0,
+    "category": "Housing",
+    "date": "2026-12-15",
+    "description": "Monthly apartment rent"
+  },
+  "E011": {
+    "name": "Dinner",
+    "amount": 500,
+    "category": "Food",
+    "date": "2026-12-17",
+    "description": "the food quality is good."
+  }
+}
