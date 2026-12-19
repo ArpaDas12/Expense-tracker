@@ -71,9 +71,23 @@
   },
   "E011": {
     "name": "Dinner",
-    "amount": 500,
+    "amount": 500.0,
     "category": "Food",
     "date": "2026-12-17",
     "description": "the food quality is good."
+  },
+  "E012": {
+    "name": "internet bill",
+    "amount": 1000.0,
+    "category": "Work",
+    "date": "2026-12-19",
+    "description": "This is necessity for my work and education."
+  },
+  "E013": {
+    "name": "pen and pencil",
+    "amount": 100.0,
+    "category": "Education",
+    "date": "2026-12-19",
+    "description": "This is necessity for my education."
   }
 }
